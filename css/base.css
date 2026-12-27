@@ -458,13 +458,14 @@ html[data-theme=dark] #posts .tp-post:not(.est-fiche) .tp-corner{border-color:co
 /* apo-base:fin */
 /* apo-base:début (codes RP : blocs HTML des membres, classes apo-) */
 .apo-scene,.apo-chrono,.apo-mood,.apo-sms{--a:var(--or);margin:22px auto;max-width:560px;box-sizing:border-box;line-height:1.55;text-align:left}
-.apo-titre{font-size:28px}
+.apo-titre{--a:var(--or);display:block;box-sizing:border-box;width:100%;margin:22px auto;padding:18px 24px!important;text-align:center;font-family:"Amelie Fierce","DM Sans",serif;font-size:36px;line-height:1.1;text-transform:uppercase;color:var(--a)}
 .apo-titre small{display:block;margin-top:-2px;line-height:1.2;font:11px "DM Mono",monospace;text-transform:uppercase;color:var(--ink);opacity:.6}
 .apo-titre>br{display:none}
 .apo-titre.ligne{display:flex;align-items:center;gap:16px}
 .apo-titre.ligne::before,.apo-titre.ligne::after{content:"";flex:1;height:1px;background:var(--a);opacity:.4}
 .apo-titre.bandeau{border-radius:14px;background:var(--a);color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.12)}
 .apo-titre.bandeau small{color:#fff;opacity:.85}
+@media (max-width:600px){.apo-titre{font-size:28px}}
 .apo-scene>br,.apo-chrono>br,.apo-mood br,.apo-sms>br{display:none}
 .af-vue .apo-scene,.af-vue .apo-chrono,.af-vue .apo-mood,.af-vue .apo-sms{--a:var(--or)!important}
 .apo-scene{text-align:center;padding:16px;border-radius:12px;background:color-mix(in srgb,var(--white) 75%,var(--card));box-shadow:0 4px 14px rgba(0,0,0,.12)}
