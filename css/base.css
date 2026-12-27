@@ -279,7 +279,7 @@ main{width:var(--w);margin:0 auto;display:flex;flex-direction:column;gap:110px;p
 .cat-f5 .card{height:312px}
 .cat-f7 .grid{grid-template-columns:535px 1fr}
 .cat-f7 .card{height:190px}
-.cat-f9 .grid,.cat-f13 .grid,.cat-f15 .grid{grid-template-columns:1fr 1fr;row-gap:30px;column-gap:66px}
+.cat-f9 .grid,.cat-f13 .grid,.cat-f15 .grid{grid-template-columns:1fr 1fr;gap:30px}
 .cat-f9 .grid>*,.cat-f13 .grid>*,.cat-f15 .grid>*{grid-column:1/-1}
 .cat-f9 .grid>.card.f15,.cat-f9 .grid>.card.f16,.cat-f13 .grid>.card.f15,.cat-f13 .grid>.card.f16,.cat-f15 .grid>.card.f15,.cat-f15 .grid>.card.f16{grid-column:auto}
 .cat-f9 .card,.cat-f13 .card{height:257px;overflow:visible}
@@ -308,9 +308,9 @@ main{width:var(--w);margin:0 auto;display:flex;flex-direction:column;gap:110px;p
 .f15 .ftitle,.f16 .ftitle{left:50%;translate:-50% 0;top:33px;font-size:48px}
 .card.f15 .fdesc,.card.f16 .fdesc{display:none}
 .card.f15 .flink::before,.card.f16 .flink::before{content:none}
-.card.f15::after,.card.f16::after{content:"";position:absolute;left:0;right:0;top:auto;width:auto;z-index:1;pointer-events:none;background:no-repeat bottom center/100% auto}
-.card.f15::after{bottom:0;height:265px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/other-planes-collines.webp)}
-.card.f16::after{bottom:32px;height:244px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/memories-photos.webp)}
+.card.f15::after,.card.f16::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background-repeat:no-repeat;background-size:100% auto}
+.card.f15::after{background-position:center bottom;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/other-planes-collines.webp)}
+.card.f16::after{background-position:center bottom 32px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/memories-photos.webp)}
 .card.f15 .pills,.card.f16 .pills{left:19px;right:auto;bottom:10px;width:313px;flex-direction:column-reverse;align-items:flex-start;gap:7px}
 .card.f16 .pills{left:auto;right:17px;align-items:flex-end}
 .card.f15 .pill,.card.f16 .pill{width:313px;flex:none}
