@@ -279,7 +279,9 @@ main{width:var(--w);margin:0 auto;display:flex;flex-direction:column;gap:110px;p
 .cat-f5 .card{height:312px}
 .cat-f7 .grid{grid-template-columns:535px 1fr}
 .cat-f7 .card{height:190px}
-.cat-f9 .grid,.cat-f13 .grid{gap:62px}
+.cat-f9 .grid,.cat-f13 .grid,.cat-f15 .grid{grid-template-columns:1fr 1fr;row-gap:30px;column-gap:66px}
+.cat-f9 .grid>*,.cat-f13 .grid>*,.cat-f15 .grid>*{grid-column:1/-1}
+.cat-f9 .grid>.card.f15,.cat-f9 .grid>.card.f16,.cat-f13 .grid>.card.f15,.cat-f13 .grid>.card.f16,.cat-f15 .grid>.card.f15,.cat-f15 .grid>.card.f16{grid-column:auto}
 .cat-f9 .card,.cat-f13 .card{height:257px;overflow:visible}
 .cat-f9 .card::after,.cat-f13 .card::after{content:"";position:absolute;right:0;bottom:0;z-index:1;pointer-events:none;background:no-repeat bottom right/contain}
 .card.f9::after{right:70px;width:246px;height:398px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/eden-tour.webp)}
@@ -302,18 +304,18 @@ main{width:var(--w);margin:0 auto;display:flex;flex-direction:column;gap:110px;p
 .card.f13 .flink::before{--t1:330px;--t2:540px;--x1:-30px;--x2:90px;--y1:4px;--y2:66px;--vit:19s}
 .card.f14 .flink::before{--t1:280px;--t2:495px;--x1:150px;--x2:-40px;--y1:-4px;--y2:58px;--vit:28s}
 @media (prefers-reduced-motion:reduce){.cat-f9 .card:hover .flink::before,.cat-f9 .card:focus-within .flink::before,.cat-f13 .card:hover .flink::before,.cat-f13 .card:focus-within .flink::before{animation:none}}
-.cat-f15 .grid{grid-template-columns:1fr 1fr;gap:66px}
-.cat-f15 .card{height:379px}
+.card.f15,.card.f16{height:379px;overflow:hidden}
 .f15 .ftitle,.f16 .ftitle{left:50%;translate:-50% 0;top:33px;font-size:48px}
-.cat-f15 .card .fdesc{display:none}
-.cat-f15 .card::after{content:"";position:absolute;left:0;right:0;bottom:0;z-index:1;pointer-events:none;background:no-repeat bottom center/100% auto}
-.card.f15::after{height:265px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/other-planes-collines.webp)}
+.card.f15 .fdesc,.card.f16 .fdesc{display:none}
+.card.f15 .flink::before,.card.f16 .flink::before{content:none}
+.card.f15::after,.card.f16::after{content:"";position:absolute;left:0;right:0;top:auto;width:auto;z-index:1;pointer-events:none;background:no-repeat bottom center/100% auto}
+.card.f15::after{bottom:0;height:265px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/other-planes-collines.webp)}
 .card.f16::after{bottom:32px;height:244px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/memories-photos.webp)}
-.cat-f15 .pills{left:19px;right:auto;bottom:10px;width:313px;flex-direction:column-reverse;align-items:flex-start;gap:7px}
-.cat-f15 .f16 .pills{left:auto;right:17px;align-items:flex-end}
-.cat-f15 .pill{width:313px;flex:none}
-.cat-f15 .pill.who{width:191px;flex:none}
-@media (max-width:820px){.cat-f9 .card,.cat-f13 .card,.cat-f15 .card,.card.f10{height:auto}.cat-f9 .card::after,.cat-f13 .card::after{content:none}.cat-f9 .flink::before,.cat-f13 .flink::before{content:none}.cat-f9 .ftitle,.cat-f13 .ftitle,.cat-f15 .ftitle{position:static;display:block;font-size:38px;padding:16px 16px 0;white-space:normal;translate:none;max-width:none}.card.f9 .fdesc,.card.f10 .fdesc,.card.f11 .fdesc,.card.f12 .fdesc,.card.f13 .fdesc,.card.f14 .fdesc{position:static;width:auto;padding:10px 16px 0}.cat-f9 .grid,.cat-f13 .grid{gap:14px}.cat-f15 .grid{grid-template-columns:1fr}.cat-f15 .card::after{position:static;display:block;height:190px;background-size:contain;margin-top:12px}.cat-f9 .pills,.cat-f13 .pills,.cat-f15 .pills{position:static;flex-direction:column;width:auto;margin:14px 9px 9px;gap:8px}.cat-f9 .pill,.cat-f13 .pill,.cat-f15 .pill,.cat-f9 .pill.who,.cat-f13 .pill.who,.cat-f15 .pill.who{width:auto;flex:none}}
+.card.f15 .pills,.card.f16 .pills{left:19px;right:auto;bottom:10px;width:313px;flex-direction:column-reverse;align-items:flex-start;gap:7px}
+.card.f16 .pills{left:auto;right:17px;align-items:flex-end}
+.card.f15 .pill,.card.f16 .pill{width:313px;flex:none}
+.card.f15 .pill.who,.card.f16 .pill.who{width:191px;flex:none}
+@media (max-width:820px){.cat-f9 .card,.cat-f13 .card,.cat-f15 .card,.card.f10,.card.f15,.card.f16{height:auto}.cat-f9 .card::after,.cat-f13 .card::after{content:none}.cat-f9 .flink::before,.cat-f13 .flink::before{content:none}.cat-f9 .ftitle,.cat-f13 .ftitle,.cat-f15 .ftitle{position:static;display:block;font-size:38px;padding:16px 16px 0;white-space:normal;translate:none;max-width:none}.card.f9 .fdesc,.card.f10 .fdesc,.card.f11 .fdesc,.card.f12 .fdesc,.card.f13 .fdesc,.card.f14 .fdesc{position:static;width:auto;padding:10px 16px 0}.cat-f9 .grid,.cat-f13 .grid,.cat-f15 .grid{grid-template-columns:1fr;row-gap:14px}.card.f15::after,.card.f16::after{position:static;display:block;height:190px;background-size:contain;margin-top:12px}.cat-f9 .pills,.cat-f13 .pills,.card.f15 .pills,.card.f16 .pills{position:static;flex-direction:column;width:auto;margin:14px 9px 9px;gap:8px}.cat-f9 .pill,.cat-f13 .pill,.card.f15 .pill,.card.f16 .pill,.cat-f9 .pill.who,.cat-f13 .pill.who,.card.f15 .pill.who,.card.f16 .pill.who{width:auto;flex:none}}
 .cat-f17 .grid{grid-template-columns:535px 535px;gap:12px;align-items:end}
 .cat-f17 .f17{height:372px}
 .card .ftitle{width:max-content;max-width:90%}
