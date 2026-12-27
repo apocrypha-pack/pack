@@ -292,9 +292,15 @@ main{width:var(--w);margin:0 auto;display:flex;flex-direction:column;gap:110px;p
 .card.f9 .fdesc,.card.f10 .fdesc,.card.f11 .fdesc,.card.f12 .fdesc,.card.f13 .fdesc,.card.f14 .fdesc{left:40px;top:86px;bottom:auto;width:483px;max-width:none}
 .card .fdesc em{font-style:normal;font-weight:700;background:var(--chipbg);color:var(--chipink);border-radius:6px;padding:3px 8px;margin-right:6px}
 .cat-f9 .pills,.cat-f13 .pills{left:auto;right:20px;bottom:13px;width:516px}
-.cat-f9 .flink::before,.cat-f13 .flink::before{content:"";position:absolute;right:0;top:10px;width:620px;height:182px;pointer-events:none;opacity:.66;transition:opacity .45s;background-repeat:repeat-x,repeat-x;background-size:310px auto,520px auto;background-position:0 0,0 62px;background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/nuage-loin.webp),url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/nuage-moyen.webp);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
-.cat-f9 .card:hover .flink::before,.cat-f9 .card:focus-within .flink::before,.cat-f13 .card:hover .flink::before,.cat-f13 .card:focus-within .flink::before{opacity:.9;animation:q-derive 20s linear infinite}
-@keyframes q-derive{to{background-position:310px 0,520px 62px}}
+.cat-f9 .flink::before,.cat-f13 .flink::before{content:"";position:absolute;right:0;top:10px;width:620px;height:182px;pointer-events:none;opacity:.66;transition:opacity .45s;background-repeat:repeat-x,repeat-x;background-size:var(--t1,310px) auto,var(--t2,520px) auto;background-position:var(--x1,0px) var(--y1,0px),var(--x2,0px) var(--y2,62px);background-image:url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/nuage-loin.webp),url(https://cdn.jsdelivr.net/gh/apocrypha-pack/pack@b85a7cf/img/nuage-moyen.webp);-webkit-mask-image:linear-gradient(90deg,transparent,#000 30%);mask-image:linear-gradient(90deg,transparent,#000 30%)}
+.cat-f9 .card:hover .flink::before,.cat-f9 .card:focus-within .flink::before,.cat-f13 .card:hover .flink::before,.cat-f13 .card:focus-within .flink::before{opacity:.9;animation:q-derive var(--vit,20s) linear infinite}
+@keyframes q-derive{to{background-position:calc(var(--x1,0px) + var(--t1,310px)) var(--y1,0px),calc(var(--x2,0px) + var(--t2,520px)) var(--y2,62px)}}
+.card.f9 .flink::before{--t1:310px;--t2:520px;--x1:0px;--x2:0px;--y1:0px;--y2:62px;--vit:20s}
+.card.f10 .flink::before{--t1:268px;--t2:470px;--x1:-70px;--x2:130px;--y1:10px;--y2:54px;--vit:26s}
+.card.f11 .flink::before{--t1:350px;--t2:575px;--x1:120px;--x2:-80px;--y1:-8px;--y2:72px;--vit:17s}
+.card.f12 .flink::before{--t1:292px;--t2:505px;--x1:60px;--x2:40px;--y1:16px;--y2:48px;--vit:23s}
+.card.f13 .flink::before{--t1:330px;--t2:540px;--x1:-30px;--x2:90px;--y1:4px;--y2:66px;--vit:19s}
+.card.f14 .flink::before{--t1:280px;--t2:495px;--x1:150px;--x2:-40px;--y1:-4px;--y2:58px;--vit:28s}
 @media (prefers-reduced-motion:reduce){.cat-f9 .card:hover .flink::before,.cat-f9 .card:focus-within .flink::before,.cat-f13 .card:hover .flink::before,.cat-f13 .card:focus-within .flink::before{animation:none}}
 .cat-f15 .grid{grid-template-columns:1fr 1fr;gap:66px}
 .cat-f15 .card{height:379px}
