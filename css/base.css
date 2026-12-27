@@ -487,7 +487,7 @@ html[data-theme=dark] #posts .tp-post:not(.est-fiche) .tp-corner{border-color:co
 .apo-sms{max-width:100%!important;width:100%!important;padding:22px 24px!important}
 @media (max-width:600px){.apo-mood img{flex-basis:120px;height:130px}}
 /* apo-base:fin */
-/* apo-base:début (mot-clé : <tag>mot</tag>) */
+/* apo-base:début (mot-clé : balise tag autour d'un mot) */
 tag{display:inline-block;margin:2px 3px 2px 0;padding:3px 10px;border-radius:30px;font:700 11px/1.4 "DM Sans",sans-serif;font-style:normal;background:color-mix(in srgb,var(--a,var(--or)) 20%,transparent);color:color-mix(in srgb,var(--a,var(--or)) 70%,var(--ink))}
 .af-vue tag{--a:var(--or)!important;background:var(--tagfond,var(--orsoft));color:var(--tagtexte,var(--or))}
 /* Code, citation, spoiler : lisibles sur le fond des messages */
